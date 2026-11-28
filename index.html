@@ -17,8 +17,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20x='4'%20y='4'%20width='56'%20height='56'%20rx='8'%20fill='%23F5F7F6'%20stroke='%23A93226'%20stroke-width='5'/%3E%3Ctext%20x='32'%20y='45'%20font-size='36'%20text-anchor='middle'%20fill='%23A93226'%20font-family='serif'%3E%E7%93%B7%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+SC:wght@500;700&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+SC:wght@500;700&display=swap"></noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+SC:wght@500;700&family=Caveat:wght@500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+SC:wght@500;700&family=Caveat:wght@500&display=swap"></noscript>
 <style>
 :root{
   --paper:#F5F7F6; --surface:#FFFFFF; --ink:#18212E; --muted:#556072;
@@ -180,6 +180,14 @@ button.cn-copy:hover .han{border-bottom-style:solid}
 }
 
 /* Days */
+.prints{margin:1.2rem 0 1.6rem}
+.polaroid{position:relative;width:74%;max-width:17rem;background:#FBF8F1;padding:.6rem .6rem 0;border-radius:2px;box-shadow:0 8px 20px rgba(0,0,0,.18),0 1px 3px rgba(0,0,0,.12);transform:rotate(-3deg);margin:0}
+.polaroid + .polaroid{margin:-.35rem 0 0 auto;transform:rotate(2.5deg)}
+.polaroid + .polaroid + .polaroid{margin:-.35rem auto 0 0;transform:rotate(-2deg)}
+.polaroid img{display:block;width:100%;height:auto}
+.polaroid figcaption{padding:.65rem 2.9rem 1rem .25rem;font-family:"Caveat","Bradley Hand","Segoe Print",cursive;font-size:1.15rem;line-height:1.2;color:#3E4148}
+.polaroid .chop{position:absolute;right:.65rem;bottom:.6rem;width:2.2rem;height:2.2rem;border-radius:3px;background:#A93226;color:#FBF8F1;font-family:var(--han);font-weight:700;font-size:.85rem;line-height:1.05;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-5deg);opacity:.92}
+@media (prefers-color-scheme:dark){.polaroid{box-shadow:0 8px 22px rgba(0,0,0,.55)}}
 .days{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
 .day{display:grid;grid-template-columns:5.5rem 1fr;gap:1.25rem;padding:1.75rem 0;border-bottom:1px solid var(--rule)}
 .day .when{line-height:1.25}
@@ -233,6 +241,7 @@ footer{padding:3rem 0 4rem;color:var(--muted);font-size:.9rem;border-top:1px sol
   a{color:#000}
   .aside a[href^="http"]::after,.src a[href^="http"]::after{content:" (" attr(href) ")";font-size:8pt;color:#444;word-break:break-all}
   .aside{background:none}
+  .prints{display:none}
 }
 </style>
 </head>
@@ -450,6 +459,11 @@ footer{padding:3rem 0 4rem;color:var(--muted);font-size:.9rem;border-top:1px sol
             <li>SQ830 leaves Singapore at 09:20 and lands at Shanghai Pudong at 14:35.</li>
             <li>Guide and driver meet us; the coach leaves at 15:45-16:00 for Shaoxing (220 km, about 3 hours).</li>
           </ul>
+<div class="prints">
+  <figure class="polaroid"><img src="photos/d1a.webp" alt="The group arriving at Shanghai Pudong, each holding a welcome rose" width="820" height="615" loading="lazy"><figcaption>Welcome roses, Pudong<span class="chop" lang="zh" aria-hidden="true"><span>浦</span><span>东</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d1b.webp" alt="Stone bridge over a Shaoxing canal at night" width="800" height="800" loading="lazy"><figcaption>Shaoxing canal by night<span class="chop" lang="zh" aria-hidden="true"><span>绍</span><span>兴</span></span></figcaption></figure>
+</div>
+
           <div class="aside">
             <span class="h">Why it matters: a canal city</span>
             <p>Shaoxing sits on the Zhedong (Eastern Zhejiang) Canal, which UNESCO lists as a component of the Grand Canal World Heritage Site: the Hangzhou Xiaoshan - Shaoxing section. The bridges, embankments and boat traffic you see over the next three days belong to that working waterway. The <a href="#canal">background essay on the canal</a> tells the wider story.</p>
@@ -468,6 +482,11 @@ footer{padding:3rem 0 4rem;color:var(--muted);font-size:.9rem;border-top:1px sol
             <li><b>Bazi Bridge</b>: a 13th-century Southern Song stone bridge that joins three streets and three rivers.</li>
             <li><b>Jianhu Winery</b>: a historic Shaoxing rice wine distillery in a Qing building, with a brewing legacy dating to 1725.</li>
           </ul>
+<div class="prints">
+  <figure class="polaroid"><img src="photos/d2a.webp" alt="The group by East Lake, Shaoxing, with the quarried cliff and boat pier behind" width="820" height="615" loading="lazy"><figcaption>East Lake in autumn<span class="chop" lang="zh" aria-hidden="true"><span>东</span><span>湖</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d2b.webp" alt="The group leaning over large jars of fermenting rice wine at Jianhu Winery" width="820" height="615" loading="lazy"><figcaption>Yellow rice wine whispers…<span class="chop" lang="zh" aria-hidden="true"><span>鉴</span><span>湖</span></span></figcaption></figure>
+</div>
+
           <div class="aside">
             <span class="h">Why it matters: Lu Xun</span>
             <p>Lu Xun is the pen name of Zhou Shuren, born in Shaoxing in 1881 into an educated family whose fortunes declined during his childhood. Britannica describes him as commonly considered the greatest writer in 20th-century Chinese literature, and an important critic known for sharp essays on China's traditions.</p>
@@ -490,6 +509,11 @@ footer{padding:3rem 0 4rem;color:var(--muted);font-size:.9rem;border-top:1px sol
             <li><b>Zhuji pearl farm harvest</b>, processing factory, pearl village and wholesale mall.</li>
             <li><b>Lanting (Orchid Pavilion)</b>, where the calligrapher Wang Xizhi and fellow scholars drank wine and wrote poems.</li>
           </ul>
+<div class="prints">
+  <figure class="polaroid"><img src="photos/d3b.webp" alt="The group in front of a pavilion with upswept eaves at Lanting" width="750" height="1000" loading="lazy"><figcaption>At the Orchid Pavilion<span class="chop" lang="zh" aria-hidden="true"><span>兰</span><span>亭</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d3a.webp" alt="A pearl farmer lifting a mussel from its net beside his boat at Zhuji" width="750" height="875" loading="lazy"><figcaption>Lifting the pearl mussels<span class="chop" lang="zh" aria-hidden="true"><span>珍</span><span>珠</span></span></figcaption></figure>
+</div>
+
           <div class="aside">
             <span class="h">Why it matters: freshwater pearls</span>
             <p>Most Chinese freshwater pearls are grown by implanting small pieces of mantle tissue into a mussel, rather than a shell bead. The main species used is the freshwater mussel <i>Hyriopsis cumingii</i>.</p>
@@ -521,6 +545,12 @@ footer{padding:3rem 0 4rem;color:var(--muted);font-size:.9rem;border-top:1px sol
             <li>Walk about 2 hours to the hotel, with many viewpoints for photos along the way.</li>
             <li>Optional after check-in: other trails such as the <b>Xihai (West Sea) Grand Canyon</b>, or a sunset hike.</li>
           </ul>
+<div class="prints">
+  <figure class="polaroid"><img src="photos/d4a.webp" alt="The group with their luggage beside the high-speed train at Huangshan North station" width="820" height="615" loading="lazy"><figcaption>All aboard to Huangshan<span class="chop" lang="zh" aria-hidden="true"><span>高</span><span>铁</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d4b.webp" alt="Cable cars climbing through misty, pine-covered granite peaks" width="750" height="825" loading="lazy"><figcaption>Up the Yungu cable car<span class="chop" lang="zh" aria-hidden="true"><span>云</span><span>谷</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d4c.webp" alt="Selfie on a stone mountain path, wrapped in thick fog" width="750" height="825" loading="lazy"><figcaption>Walking in the clouds<span class="chop" lang="zh" aria-hidden="true"><span>黄</span><span>山</span></span></figcaption></figure>
+</div>
+
           <div class="aside">
             <span class="h">Why it matters: the mountain in the paintings</span>
             <p>Mount Huangshan was inscribed by UNESCO in 1990 as a mixed site, recognised for both its natural and its cultural value. UNESCO describes how its peaks rising out of a sea of clouds drew hermits, poets and landscape painters, and inspired some of the finest Chinese painting, poetry and temple architecture. It also notes that the mountain shaped the image of the Oriental landscape in the world's imagination.</p>
@@ -545,6 +575,12 @@ footer{padding:3rem 0 4rem;color:var(--muted);font-size:.9rem;border-top:1px sol
             <li>Optional: <b>Beginning-to-Believe Peak</b>, overlooking Mushroom Pavilion.</li>
             <li>Lunch at the hotel, then the Yungu cable car down.</li>
           </ul>
+<div class="prints">
+  <figure class="polaroid"><img src="photos/d5a.webp" alt="The group in matching orange hotel down coats on a sunlit ledge at sunrise" width="820" height="615" loading="lazy"><figcaption>Sunrise in borrowed coats<span class="chop" lang="zh" aria-hidden="true"><span>日</span><span>出</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d5b.webp" alt="Granite pinnacles and pine-covered cliffs under a clear blue sky" width="820" height="615" loading="lazy"><figcaption>Peaks and pines in Huangshan<span class="chop" lang="zh" aria-hidden="true"><span>奇</span><span>松</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d5c.webp" alt="A porter climbing stone steps with loads hung from a shoulder pole" width="800" height="800" loading="lazy"><figcaption>The porters carry it all up<span class="chop" lang="zh" aria-hidden="true"><span>挑</span><span>山</span></span></figcaption></figure>
+</div>
+
           <div class="aside">
             <span class="h">Why it matters: what you are looking at</span>
             <p>The mountain has been admired for well over a thousand years. UNESCO's records note that it was given the name Huangshan by imperial order in 747, during the Tang dynasty, and that its scenery first entered the Chinese imagination at that time. Ever since, it has drawn a steady stream of visitors, poets and painters. The pines growing out of bare granite, and the peaks appearing and disappearing in cloud, are the same motifs you will have seen in ink landscape scrolls. Sunrise from Refreshing Terrace is one of the classic Huangshan views, which is why the early start is worth it.</p>
@@ -567,6 +603,12 @@ footer{padding:3rem 0 4rem;color:var(--muted);font-size:.9rem;border-top:1px sol
             <li>Coach to Jingdezhen (about 2.5 hours).</li>
             <li><b>Taoxichuan designer ceramics market</b> (Thursday to Saturday, 4-10 pm).</li>
           </ul>
+<div class="prints">
+  <figure class="polaroid"><img src="photos/d6a.webp" alt="Hongcun village reflected in a still lake, with a woman in blue-and-white costume holding a paper parasol" width="820" height="615" loading="lazy"><figcaption>Hongcun in the mirror<span class="chop" lang="zh" aria-hidden="true"><span>宏</span><span>村</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d6b.webp" alt="The group seated at old wooden desks in the lecture hall of Nanhu Academy" width="820" height="704" loading="lazy"><figcaption>Nanhu Academy roll call<span class="chop" lang="zh" aria-hidden="true"><span>书</span><span>院</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d6c.webp" alt="Victor reclining on a carved wooden couch with a low table, miming a pipe, while a fellow traveller laughs" width="800" height="800" loading="lazy"><figcaption>Victor chasing the dragon<span class="chop" lang="zh" aria-hidden="true"><span>卧</span><span>榻</span></span></figcaption></figure>
+</div>
+
           <div class="aside">
             <span class="h">Why it matters: a merchant village built around water</span>
             <p>Hongcun and its neighbour Xidi, in Yi County, were inscribed by UNESCO in 2000 as the Ancient Villages in Southern Anhui. They were built by officials and merchants who made their fortunes elsewhere and came home to build. Their society was organised around family and clan, and their wealth came from trade.</p>
@@ -587,6 +629,12 @@ footer{padding:3rem 0 4rem;color:var(--muted);font-size:.9rem;border-top:1px sol
             <li><b>Sanbao International Ceramic Art Village</b>: a countryside colony of studios and galleries.</li>
             <li><b>China Porcelain Museum</b>: about 2,000 exhibits across Jingdezhen's history. <b>Passport required.</b></li>
           </ul>
+<div class="prints">
+  <figure class="polaroid"><img src="photos/d7a.webp" alt="The group seated in front of the sculpted sign of the China Ceramic Museum, Jingdezhen" width="820" height="615" loading="lazy"><figcaption>China Ceramic Museum<span class="chop" lang="zh" aria-hidden="true"><span>景</span><span>德</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d7b.webp" alt="Seated inside an old brick kiln arch decorated with ceramic pieces at Sanbao" width="750" height="828" loading="lazy"><figcaption>Sanbao kiln studio<span class="chop" lang="zh" aria-hidden="true"><span>三</span><span>宝</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d7c.webp" alt="A tall arched facade of glazed tiles glowing orange at night" width="820" height="615" loading="lazy"><figcaption>Taoxichuan after dark<span class="chop" lang="zh" aria-hidden="true"><span>陶</span><span>溪</span></span></figcaption></figure>
+</div>
+
           <div class="aside">
             <span class="h">Why it matters: the porcelain capital</span>
             <p>Jingdezhen began as a market town called Changnanzhen and took its present name in 1004, the first year of the Song emperor's Jingde reign. By the late 12th century it was exporting porcelain in great quantities. Under the Ming (1368-1644) it produced high-quality ware on a vast scale for the imperial household and the government.</p>
@@ -606,6 +654,12 @@ footer{padding:3rem 0 4rem;color:var(--muted);font-size:.9rem;border-top:1px sol
             <li><b>Ancient Kiln &amp; Folk Customs Museum</b>: an outdoor park of old kilns and workshops.</li>
             <li>Free time for shopping in Taoxichuan.</li>
           </ul>
+<div class="prints">
+  <figure class="polaroid"><img src="photos/d8a.webp" alt="Gilded statue of Tong Bin standing in flames, above an altar of blue-and-white porcelain, at the Imperial Kiln Museum" width="800" height="800" loading="lazy"><figcaption>Tong Bin, god of wind and fire<span class="chop" lang="zh" aria-hidden="true"><span>御</span><span>窑</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d8b.webp" alt="The group raising small porcelain tea cups around a long wooden table" width="820" height="451" loading="lazy"><figcaption>Tea among the porcelain<span class="chop" lang="zh" aria-hidden="true"><span>品</span><span>茶</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d8c.webp" alt="Two young women in historical costume riding a pink scooter" width="800" height="800" loading="lazy"><figcaption>Old dress, new wheels<span class="chop" lang="zh" aria-hidden="true"><span>街</span><span>拍</span></span></figcaption></figure>
+</div>
+
           <div class="aside">
             <span class="h">Why it matters: from Jingdezhen to the world</span>
             <p>Chinese porcelain reached Europe in the 14th century as a great luxury; early pieces were often set in gilt silver mounts. After Portugal opened sea routes to Asia in the early 16th century, Chinese potters began making wares for the export market. One early ewer carries the Portuguese royal arms painted upside down, because the painters did not know the symbol.</p>
@@ -627,6 +681,12 @@ footer{padding:3rem 0 4rem;color:var(--muted);font-size:.9rem;border-top:1px sol
             <li><b>Yaoli Ancient Town</b>, with remains of 127 mining pits, 67 kiln sites and 600 workshops.</li>
             <li><b>Fuliang Ancient Government Office</b>, a county office dating to the Tang dynasty.</li>
           </ul>
+<div class="prints">
+  <figure class="polaroid"><img src="photos/d9a.webp" alt="The group in front of the round red Ceramic Palace, its walls covered in porcelain shards" width="800" height="800" loading="lazy"><figcaption>Xinping Ceramic Palace<span class="chop" lang="zh" aria-hidden="true"><span>瓷</span><span>宫</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d9b.webp" alt="A vase-shaped window framing a courtyard wall set with porcelain plates, tiles and vases" width="750" height="900" loading="lazy"><figcaption>A vase-shaped window<span class="chop" lang="zh" aria-hidden="true"><span>平</span><span>安</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d9c.webp" alt="Old stone houses beside a river under misty, rainy hills" width="820" height="615" loading="lazy"><figcaption>Yaoli in the rain<span class="chop" lang="zh" aria-hidden="true"><span>瑶</span><span>里</span></span></figcaption></figure>
+</div>
+
           <div class="aside">
             <span class="h">Why it matters: the word kaolin</span>
             <p>Gaoling village, in Ehu Town, Fuliang County, gave its name to two geological terms: kaolin clay and kaolin stone. Kaolin is the white clay that makes true hard-paste porcelain possible. It was mined at Gaoling for more than 1,200 years, from the Southern and Northern Dynasties until 1969, when the deposit was exhausted.</p>
@@ -650,6 +710,11 @@ footer{padding:3rem 0 4rem;color:var(--muted);font-size:.9rem;border-top:1px sol
             <li><b>Former French Concession</b> walk: Wukang Road villas and plane trees, then Xintiandi's <i>shikumen</i> stone-gate houses.</li>
             <li><b>Shanghai Tower</b>, including the 118th-floor observation deck.</li>
           </ul>
+<div class="prints">
+  <figure class="polaroid"><img src="photos/d10a.webp" alt="The group on the Bund with the Pudong skyline across the river" width="820" height="656" loading="lazy"><figcaption>Pudong from the Bund<span class="chop" lang="zh" aria-hidden="true"><span>外</span><span>滩</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d10b.webp" alt="The group raising cups of yellow rice wine in a toast around a round dinner table" width="820" height="615" loading="lazy"><figcaption>Gan bei to yellow rice wine!<span class="chop" lang="zh" aria-hidden="true"><span>干</span><span>杯</span></span></figcaption></figure>
+</div>
+
           <div class="aside">
             <span class="h">Why it matters: Shanghai Tower</span>
             <p>Completed in 2015, Shanghai Tower rises 632 m over 128 floors. The Council on Vertical Urbanism (formerly the Council on Tall Buildings and Urban Habitat) ranks it the world's third-tallest building, after Burj Khalifa in Dubai and Merdeka 118 in Kuala Lumpur, and the tallest in China.</p>
@@ -674,6 +739,12 @@ footer{padding:3rem 0 4rem;color:var(--muted);font-size:.9rem;border-top:1px sol
             <li><b>Nanjing Road</b>: from long-established Chinese brands to international boutiques.</li>
             <li><b>Farewell dinner.</b></li>
           </ul>
+<div class="prints">
+  <figure class="polaroid"><img src="photos/d11a.webp" alt="The group in Yu Garden, with the dragon-topped wall and autumn ginkgo behind" width="800" height="800" loading="lazy"><figcaption>Yu Garden's dragon wall<span class="chop" lang="zh" aria-hidden="true"><span>豫</span><span>园</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d11b.webp" alt="Photographing a group holding flags outside the site of the First National Congress of the Communist Party of China" width="820" height="615" loading="lazy"><figcaption>Snapping the snappers<span class="chop" lang="zh" aria-hidden="true"><span>一</span><span>大</span></span></figcaption></figure>
+  <figure class="polaroid"><img src="photos/d11c.webp" alt="The wedge-shaped red-brick Wukang Mansion at a busy junction" width="800" height="800" loading="lazy"><figcaption>Wukang Mansion<span class="chop" lang="zh" aria-hidden="true"><span>武</span><span>康</span></span></figcaption></figure>
+</div>
+
           <div class="aside">
             <span class="h">Why it matters: the Bund</span>
             <p>Shanghai was one of the first Chinese ports opened to Western trade, and it long dominated the nation's commerce. The Bund is where that history is most visible. Shanghai's government describes it as a 1.5 km protected historic waterfront, lined by 52 Gothic and Baroque-style buildings that once housed old Shanghai's banks and trading companies.</p>
@@ -692,6 +763,10 @@ footer{padding:3rem 0 4rem;color:var(--muted);font-size:.9rem;border-top:1px sol
             <li>Coach to Pudong Airport departs at 10:30.</li>
             <li>SQ831 departs at 13:50.</li>
           </ul>
+<div class="prints">
+  <figure class="polaroid"><img src="photos/d12a.webp" alt="Selfie on the coach with the group smiling from the seats behind" width="800" height="800" loading="lazy"><figcaption><span class="han" lang="zh">谢谢</span> Rosalie for an outstanding tour!<span class="chop" lang="zh" aria-hidden="true"><span>再</span><span>见</span></span></figcaption></figure>
+</div>
+
           <div class="aside tip">
             <span class="h">Tip</span>
             <p>Keep passport, medication, valuables and electronics in hand luggage, and see the <a href="#power">power bank note</a>.</p>

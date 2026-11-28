@@ -12,11 +12,12 @@
 - Practical tips: entry, payments, connectivity, power banks, weather, packing and food
 - A tick-off checklist that saves on your own device
 - Sources in APA 7 format
+- A Polaroid photo diary for each day, added after the trip (in the `photos` folder)
 
 ## Publishing on GitHub Pages
 
 1. Create a public repository named exactly `east-china-odyssey` (the sharing preview depends on this name).
-2. Upload `index.html`, `og-image.png` and this `README.md`.
+2. Upload `index.html`, `og-image.png`, this `README.md` and the `photos` folder (keep the folder name, as the page looks for the photos there).
 3. Go to **Settings > Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
 4. After a minute or two, the page is live at the address above. Share that link in the group chat.
 
