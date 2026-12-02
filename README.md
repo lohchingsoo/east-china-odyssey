@@ -1,16 +1,26 @@
-# Western Japan in ten days
+# East China Odyssey, 15-26 November 2026
 
-A single-page travel plan: a train-map style route, the two hotels, and a day-by-day timeline with pro tips and a photo after each stop, December weather and travel tips.
+**Pearls, Peaks & Porcelain.** Trip briefing for the travelling group: Shaoxing, Huangshan, Jingdezhen and Shanghai.
 
-Contents
-- index.html - the page
-- images/ - 52 photos (WebP, 800 x 600) plus share.jpg, the link-preview picture, from Wikimedia Commons; credits and licences are listed at the bottom of the page
+**Open the briefing:** https://lohchingsoo.github.io/east-china-odyssey/
 
-No personal names, travel dates, booking numbers or flight numbers are included.
+## What's inside
 
-Publish on GitHub Pages
-1. In the western-japan-2026 repository, choose Add file > Upload files.
-2. Drag in index.html and the whole images folder, replacing the old index.html. Commit.
-3. Settings > Pages > Deploy from branch > main / root (already set if the site is live).
+- Stylised route map, hotels (Chinese names, map and website links) and a transport timetable
+- Day-by-day plan, with the story behind each place
+- Background reading on the Grand Canal, pearls and blue-and-white porcelain
+- Practical tips: entry, payments, connectivity, power banks, weather, packing and food
+- A tick-off checklist that saves on your own device
+- Sources in APA 7 format
+- A Polaroid photo diary for each day, added after the trip (in the `photos` folder)
 
-To view offline, unzip and open index.html in any browser.
+## Publishing on GitHub Pages
+
+1. Create a public repository named exactly `east-china-odyssey` (the sharing preview depends on this name).
+2. Upload `index.html`, `og-image.png`, this `README.md` and the `photos` folder (keep the folder name, as the page looks for the photos there).
+3. Go to **Settings > Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
+4. After a minute or two, the page is live at the address above. Share that link in the group chat.
+
+The page asks search engines not to list it, but anyone with the link can open it. Share it only with the group.
+
+Prepared on a best-effort basis, based on the organiser's documents. Please follow the organiser's latest updates if anything differs.
